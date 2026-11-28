@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CALX | Calisthenics Performance Index &amp; Calculator</title>
+<meta name="description" content="Explore CALX, a calisthenics performance index and calculator. Assess selected exercises, calculate benchmark-based scores, understand your results, and track your performance.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="CALX">
+<meta name="application-name" content="CALX">
+<meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="theme-color" content="#0a0d1c">
+<link rel="canonical" href="https://mycalxsystembyanugrah.netlify.app/">
+
+<!-- Search and social sharing metadata -->
+<meta name="keywords" content="CALX, CALX system, CALX calculator, calisthenics performance index, calisthenics calculator, bodyweight strength assessment">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CALX">
+<meta property="og:title" content="CALX | Calisthenics Performance Index">
+<meta property="og:description" content="A benchmark-based calisthenics performance index. Assess selected exercises and understand your performance with CALX.">
+<meta property="og:url" content="https://mycalxsystembyanugrah.netlify.app/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="CALX | Calisthenics Performance Index">
+<meta name="twitter:description" content="Assess selected calisthenics exercises with the CALX benchmark-based performance index.">
+
+<!-- Structured data: describes the existing CALX website and calculator. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://mycalxsystembyanugrah.netlify.app/#website",
+      "url": "https://mycalxsystembyanugrah.netlify.app/",
+      "name": "CALX",
+      "alternateName": "CALX Calisthenics Performance Index",
+      "description": "The official website for the CALX benchmark-based calisthenics performance index."
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://mycalxsystembyanugrah.netlify.app/#app",
+      "name": "CALX — Calisthenics Performance Index",
+      "url": "https://mycalxsystembyanugrah.netlify.app/",
+      "description": "A browser-based assessment that calculates benchmark-based scores for selected calisthenics exercises and presents a performance report.",
+      "applicationCategory": "SportsApplication",
+      "operatingSystem": "Any"
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0d1c;--panel:#111634;--line:#262d57;--purple:#6a3fd1;--purple2:#9b7bff;--gold:#c9a24b;--text:#f4f5fb;--mute:#a7acc8;--bad:#ff8f8f;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 Barlow,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3,.disp{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;line-height:1.05;margin:0;font-weight:700}
+h2{font-size:clamp(30px,6vw,44px);margin-bottom:14px}h3{font-size:22px;margin-bottom:6px}
+p{margin:0 0 14px}a{color:var(--purple2)}
+.w{max-width:960px;margin:0 auto;padding:0 20px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.mute{color:var(--mute)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:6px;font:600 17px Barlow,system-ui,sans-serif;border:1px solid var(--purple);background:var(--purple);color:#fff;cursor:pointer;text-decoration:none}
+.btn:hover{background:#7b52e0}.btn.alt{background:transparent;border-color:var(--line);color:var(--text)}.btn.alt:hover{border-color:var(--gold)}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+/* hero */
+.hero{padding:72px 0 56px;border:0}
+.hero h1{font-size:clamp(96px,26vw,210px);font-weight:800;letter-spacing:.02em;line-height:.85}
+.hero .sub{font:500 clamp(16px,3.4vw,22px) "Barlow Condensed",sans-serif;letter-spacing:.28em;color:var(--gold);margin:10px 0 28px}
+.hero h2{max-width:14ch}.hero p.lead{max-width:60ch;color:var(--mute)}
+.ruler{position:relative;margin:44px 0 6px;height:64px;-webkit-mask-image:linear-gradient(90deg,#000 62%,transparent);mask-image:linear-gradient(90deg,#000 62%,transparent)}
+.ruler i{position:absolute;left:0;right:0;bottom:22px;height:14px;background:repeating-linear-gradient(90deg,var(--line) 0 2px,transparent 2px 24px);transform-origin:left;animation:draw 1.4s ease-out both}
+.ruler b{position:absolute;left:52%;bottom:14px;width:3px;height:42px;background:var(--gold)}
+.ruler span{position:absolute;left:calc(52% + 10px);top:0;font:600 14px Barlow,sans-serif;color:var(--gold);white-space:nowrap}
+.rl{font-size:14px;color:var(--mute);margin:0}
+@keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* content */
+.cols{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.item{border-left:3px solid var(--gold);padding:2px 0 2px 16px}.item p{color:var(--mute);margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none;margin:18px 0}
+.chips li{border:1px solid var(--line);padding:8px 14px;border-radius:999px;background:var(--panel)}
+code,.fx{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92em;background:var(--panel);padding:2px 6px;border-radius:4px}
+table{width:100%;border-collapse:collapse;font-size:16px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}th{color:var(--gold);font-weight:600}
+.scroll{overflow-x:auto}
+/* assessment */
+#app{min-height:100vh}.top{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.brand{font:800 28px "Barlow Condensed",sans-serif;letter-spacing:.08em}
+.prog{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:6px 0 4px}.prog>div{height:100%;background:var(--gold);transition:width .3s}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px;margin:22px 0}
+.f{margin:0 0 24px}.f>label,.lab{display:block;font-weight:600;font-size:18px;margin-bottom:2px}
+.h{color:var(--mute);font-size:15px;margin:0 0 8px}
+.in{display:flex;align-items:center;gap:10px}
+input[type=text],input[type=email]{width:100%}
+input:not([type=checkbox]):not([type=radio]){min-height:52px;font:500 18px Barlow,sans-serif;background:var(--bg);color:var(--text);border:1px solid #3a4378;border-radius:6px;padding:0 14px;max-width:340px}
+.in input{max-width:160px}.in span{color:var(--mute)}
+.e{color:var(--bad);font-size:15px;margin:6px 0 0;min-height:0}
+.opt{display:flex;gap:12px;align-items:flex-start;padding:14px;border:1px solid var(--line);border-radius:8px;margin-bottom:10px;cursor:pointer;min-height:52px}
+.opt:has(input:checked){border-color:var(--gold);background:#161c42}.opt input{margin-top:5px;width:20px;height:20px;accent-color:var(--gold)}
+.opt small{display:block;color:var(--mute)}
+.chk{display:flex;gap:10px;align-items:center;margin-top:8px;color:var(--gold)}.chk input{width:20px;height:20px;accent-color:var(--gold)}
+.nav{display:flex;justify-content:space-between;gap:12px;margin:10px 0 60px}
+.note{border:1px solid var(--gold);border-radius:8px;padding:14px 16px;color:#e9d9ad;background:#1a1730;margin:16px 0}
+/* results */
+.score{font:800 clamp(80px,22vw,170px)/0.9 "Barlow Condensed",sans-serif;color:#fff}
+.scale{position:relative;height:46px;margin:22px 0 4px}
+.scale .t{position:absolute;left:0;right:0;top:20px;height:6px;background:var(--line);border-radius:3px}
+.scale .m,.scale .u{position:absolute;top:8px;width:3px;height:30px}.scale .m{background:var(--gold)}.scale .u{background:var(--purple2);width:6px;border-radius:3px}
+.scale .l{position:absolute;top:-2px;font-size:13px;color:var(--gold);transform:translateX(-50%)}
+.bar{display:grid;grid-template-columns:150px 1fr 64px;gap:10px;align-items:center;margin:10px 0}
+.bar .tr{position:relative;height:16px;background:var(--line);border-radius:3px}.bar .fl{height:100%;background:var(--purple);border-radius:3px}
+.bar .bm{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--gold)}
+@media(max-width:560px){.bar{grid-template-columns:1fr 56px}.bar .tr{grid-column:1/3;order:3}}
+.ex{border-top:1px solid var(--line);padding:16px 0}.ex:first-child{border:0}
+.ex .big{font:700 34px "Barlow Condensed",sans-serif;color:var(--gold)}
+.status{margin-top:12px;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--mute);font-size:15px}
+@media print{body{background:#fff;color:#000}.btn,.nav,.top{display:none}.card,.note{border-color:#999;background:#fff;color:#000}.mute,.h{color:#333}}
+</style>
+</head>
+<body>
+<div id="app">
+  <!-- Crawlable landing-page content shown before the calculator JavaScript loads.
+       The existing app replaces this content on startup, so the finished UI is unchanged. -->
+  <main>
+    <header class="hero">
+      <div class="w">
+        <h1 class="disp">CALX</h1>
+        <p class="sub">CALISTHENICS PERFORMANCE INDEX</p>
+        <h2>Measure Your Strength. Understand Your Performance.</h2>
+        <p class="lead">CALX is a benchmark-based calisthenics performance index and calculator. Assess selected bodyweight exercises, calculate exercise scores, review category performance and identify areas to develop.</p>
+        <p><a class="btn" href="#about">Explore CALX</a></p>
+      </div>
+    </header>
+    <section id="about">
+      <div class="w">
+        <h2>What is CALX?</h2>
+        <p>CALX is a calisthenics performance assessment system that summarizes results across selected exercises, including push-ups, dips, pike push-ups, pull-ups, dead hangs, squats, Bulgarian split squats, hollow holds, L-sits and handstands.</p>
+        <p>It uses exercise-specific benchmarks and exponents to calculate individual scores. Its overall index uses the arithmetic mean of scored exercises multiplied by ten. A score of 1,000 represents the defined benchmark level; it is not a maximum score.</p>
+      </div>
+    </section>
+    <section id="method">
+      <div class="w">
+        <h2>How the CALX score works</h2>
+        <p>Exercise Score = 100 × (User Result ÷ Benchmark) ^ Exponent.</p>
+        <p>CALX reports individual exercise scores and category indices for pushing strength, pulling strength, lower-body performance, core strength and static holds. Results that do not have a comparable benchmark may be recorded without being scored.</p>
+      </div>
+    </section>
+    <section id="limits">
+      <div class="w">
+        <h2>CALX limitations and privacy</h2>
+        <p>CALX is a performance index, not a measure of health, muscle development, athletic ability or overall fitness. It has not been scientifically validated and does not make population-ranking claims. Results are based on self-reported numbers.</p>
+      </div>
+    </section>
+  </main>
+  <noscript>
+    <div class="w"><p>JavaScript is required to use the interactive CALX assessment calculator. The information above describes the CALX calisthenics performance index.</p></div>
+  </noscript>
+</div>
+<template id="info">
+<section id="method"><div class="w">
+<h2>How the score works</h2>
+<p>Each exercise is scored with one formula: <span class="fx">Exercise Score = 100 × (User Result ÷ Benchmark) ^ Exponent</span>. A score of 100 means you matched that exercise’s benchmark. Individual scores are never capped.</p>
+<div class="scroll"><table><caption class="mute" style="text-align:left;padding-bottom:8px">Scoring parameters</caption><thead><tr><th>Exercise</th><th>Benchmark</th><th>Exponent</th><th>Category</th></tr></thead><tbody id="ptable"></tbody></table></div>
+<p style="margin-top:16px"><b>Overall score.</b> Overall CALX Score = 10 × the arithmetic mean of all scored exercises. If every scored exercise equals its benchmark, the overall score is exactly 1,000. <b>1,000 is a benchmark level, not a maximum</b> — there is no ceiling, and a score above 1,000 does not mean every exercise is above its benchmark.</p>
+<p><b>Category index.</b> The mean of the scored exercises in a category. It is an internal CALX figure, not a validated physiological measurement. Exercises without a comparable score are left out of averages, never counted as zero.</p>
+<p><b>Variations.</b> Only the full L-sit and the chest-to-wall or back-to-wall handstand have defined benchmarks. Tuck L-sits and freestanding handstands are recorded but not scored, because no defensible benchmark has been set for them. Bulgarian split squats are scored on your lower-performing leg.</p>
+</div></section>
+<section id="limits"><div class="w">
+<h2>Limitations and privacy</h2>
+<p><b>Limitations.</b> CALX is a performance index, not a measure of health, muscle development, athletic ability or overall fitness. It has no scientific validation and no population data, so it makes no percentile or ranking claims. Results rely on self-reported numbers. Assessments with different scored exercises or movement variations may not be directly comparable.</p>
+<p><b>Privacy.</b> Your name and email are collected only to produce and deliver the report you request. They are not used for marketing, and you are not subscribed to anything. Your answers are held in your browser while you use the page and are not stored by CALX; refreshing the page clears them. The email is sent through a third-party delivery service, which may keep a send log. <span id="ret"></span> To request deletion, contact <span id="ctc"></span>.</p>
+<p class="mute">CALX does not collect passwords, phone numbers or birth dates, and puts no personal data in URLs or analytics.</p>
+</div></section>
+</template>
+<script>
+/* ===== Central configuration: edit here only ===== */
+const CONFIG={
+  aggregation:{mode:'equal',multiplier:10,minEligible:5,confirmed:false}, // set confirmed:true once equal weighting is officially adopted
+  splitSquatRule:'lower',                     // Bulgarian split squats scored on the lower leg
+  wallVariants:['chest','back'],              // handstand variations scored with the wall benchmark
+  contactEmail:'',                            // e.g. 'privacy@yourdomain.com'
+  retentionText:'',                           // e.g. 'Delivery logs are deleted after 30 days.'
+  emailjs:{serviceId:'',templateId:'',publicKey:''}, // see hosting guide
+  categories:{push:'Pushing strength',pull:'Pulling strength',lower:'Lower-body performance',core:'Core strength',static:'Static holds & body control'},
+  exercises:{
+    pullups:{name:'Pull-ups',bench:10,exp:1.5,cat:'pull',kind:'reps',max:60,label:'Strict pull-ups',help:'From a full hang, chin clearly over the bar, arms straight at the bottom, no swinging. Zero is a valid result.'},
+    deadhang:{name:'Dead hang',bench:60,exp:0.9,cat:'pull',kind:'sec',max:600,label:'Dead hang',help:'Hang from a bar with straight arms. Stop when your grip releases or form fails.'},
+    pushups:{name:'Push-ups',bench:40,exp:1.0,cat:'push',kind:'reps',max:200,label:'Standard push-ups',help:'Body in a straight line, chest to about a fist from the floor, arms fully straight at the top.'},
+    dips:{name:'Dips',bench:20,exp:1.3,cat:'push',kind:'reps',max:100,label:'Parallel-bar dips',help:'Lower until upper arms are parallel to the floor, then press to full lockout.'},
+    pike:{name:'Pike push-ups',bench:20,exp:1.25,cat:'push',kind:'reps',max:100,label:'Pike push-ups',help:'Hips high, feet on the floor. Lower your head between your hands, press back to straight arms.'},
+    squats:{name:'Squats',bench:60,exp:0.8,cat:'lower',kind:'reps',max:300,label:'Bodyweight squats',help:'Feet flat, thighs at least parallel to the floor, stand fully at the top.'},
+    bss:{name:'Bulgarian split squats',bench:30,exp:1.1,cat:'lower',kind:'reps',max:100,unitNote:'per leg'},
+    hollow:{name:'Hollow hold',bench:60,exp:1.0,cat:'core',kind:'sec',max:600,label:'Hollow hold',help:'Lower back pressed down, arms overhead, shoulders and legs lifted. Stop when your lower back lifts.'},
+    lsit:{name:'Full L-sit',bench:30,exp:1.5,cat:'core',kind:'sec',max:120},
+    handstand:{name:'Wall handstand',bench:60,exp:1.4,cat:'static',kind:'sec',max:600}
+  }
+};
+const E=CONFIG.exercises;
+/* ===== Scoring ===== */
+const exScore=(k,r)=>100*Math.pow(r/E[k].bench,E[k].exp);
+function aggregate(scores){const n=scores.length;if(!n)return{score:null,n:0};return{score:CONFIG.aggregation.multiplier*scores.reduce((a,b)=>a+b,0)/n,n}}
+const FIELDS={...Object.fromEntries(Object.entries(E).filter(([k,e])=>e.label).map(([k,e])=>[k,e])),
+  bssL:{kind:'reps',max:100,label:'Bulgarian split squats — left leg',help:'Rear foot elevated, front thigh at least parallel. Count each leg separately.'},
+  bssR:{kind:'reps',max:100,label:'Bulgarian split squats — right leg',help:'Same standard as the left leg.'},
+  lsitTime:{kind:'sec',max:120,label:'Hold duration',help:'Your longest verified hold, in seconds.'},
+  hsTime:{kind:'sec',max:600,label:'Hold duration',help:'Your longest verified hold, in seconds.'}};
+function compute(a){
+  const n=k=>parseFloat(a[k]),items=[],unit=(k,v)=>E[k].kind==='reps'?v+' reps':v+' s';
+  const add=(k,name,result,display,scored,note)=>items.push({k,name,result,display,scored,note,score:scored?exScore(k,result):null});
+  ['pushups','dips','pike','pullups','deadhang','squats','hollow'].forEach(k=>add(k,E[k].name,n(k),unit(k,n(k)),true));
+  const l=n('bssL'),r=n('bssR'),b=Math.min(l,r);add('bss',E.bss.name,b,`${l} left / ${r} right; scored on the lower leg (${b} reps)`,true);
+  if(a.lsitVar==='full')add('lsit','Full L-sit',n('lsitTime'),unit('lsit',n('lsitTime')),true);
+  else if(a.lsitVar==='tuck')add('lsit','Tuck L-sit',n('lsitTime'),'Tuck L-sit, '+n('lsitTime')+' s',false,'A tuck L-sit is not equivalent to a full L-sit. No tuck benchmark has been established, so it is recorded but not scored.');
+  else add('lsit','L-sit',null,'Cannot currently hold an L-sit',false,'Recorded as your current ability. It is not scored as zero.');
+  if(CONFIG.wallVariants.includes(a.hsVar)){const v=a.hsVar==='chest'?'Chest-to-wall':'Back-to-wall';add('handstand',v+' handstand',n('hsTime'),unit('handstand',n('hsTime')),true)}
+  else if(a.hsVar==='free')add('handstand','Freestanding handstand',n('hsTime'),'Freestanding, '+n('hsTime')+' s',false,'Freestanding and wall-supported holds are not equivalent. No freestanding benchmark has been established, so it is recorded but not scored.');
+  else add('handstand','Handstand',null,'Cannot currently hold a handstand',false,'Recorded as your current ability. It is not scored as zero.');
+  const scored=items.filter(i=>i.scored),agg=aggregate(scored.map(i=>i.score));
+  const cats=Object.entries(CONFIG.categories).map(([c,name])=>{const s=scored.filter(i=>E[i.k].cat===c);return{c,name,idx:s.length?s.reduce((x,i)=>x+i.score,0)/s.length:null,n:s.length}});
+  const have=cats.filter(c=>c.idx!==null).sort((x,y)=>y.idx-x.idx);
+  return{items,scored,agg,cats,have,eligible:agg.n>=CONFIG.aggregation.minEligible,high:have[0],low:have[have.length-1],priorities:priorities(have,scored)};
+}
+const TRACK={push:'strict push-ups, dips and pike push-ups',pull:'strict pull-ups and dead-hang duration',lower:'squats and Bulgarian split squats',core:'hollow-hold duration and your current L-sit variation',static:'your handstand hold time'};
+const WORK={push:'consistent pushing practice with controlled form',pull:'consistent pulling practice, building strict repetitions and hanging time gradually',lower:'regular single-leg and two-leg lower-body work',core:'progressive core-control work such as hollow holds',static:'regular, safe handstand practice at your current variation'};
+function priorities(have,scored){
+  const out=[];if(have.length<2)return out;
+  const spread=have[0].idx-have[have.length-1].idx;
+  if(spread<=15){out.push({t:'Maintain balanced development',w:`Your measured category indices are within ${Math.round(spread)} points of each other, so no single area stands out as lagging. Keep tracking all measured areas.`});return out}
+  const low=[...have].reverse(),used=new Set();
+  for(const c of low.slice(0,2)){if(out.length>=2)break;if(c.idx>=have[0].idx)continue;used.add(c.c);
+    out.push({t:`Prioritize ${c.name.toLowerCase()}`,w:`${c.name} scores ${c.idx.toFixed(0)}, lower than your strongest measured category (${have[0].name}, ${have[0].idx.toFixed(0)}). You could work on ${WORK[c.c]}. Track ${TRACK[c.c]} in a future assessment.`})}
+  const ex=[...scored].filter(i=>!used.has(E[i.k].cat)).sort((x,y)=>x.score-y.score)[0];
+  if(ex&&ex.score<100)out.push({t:`Develop ${ex.name.toLowerCase()}`,w:`${ex.name} scored ${ex.score.toFixed(0)}, below its benchmark of 100. Track this result again in a future assessment.`});
+  return out.slice(0,3)}
+/* ===== State ===== */
+const S={step:'home',a:{},v:{},err:{}};
+const FLOW=['assess','identity','push','pull','lower','core','hand','review'];
+const STAGE={push:{t:'Stage A: Pushing strength',keys:['pushups','dips','pike']},pull:{t:'Stage B: Pulling strength',keys:['pullups','deadhang']},lower:{t:'Stage C: Lower-body performance',keys:['squats','bssL','bssR']},core:{t:'Stage D: Core strength',keys:['hollow']},hand:{t:'Stage E: Handstand ability',keys:[]}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=(n,d=0)=>n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const $=s=>document.querySelector(s);
+function keysFor(step){
+  if(step==='identity')return['name','email'];
+  const k=[...(STAGE[step]?.keys||[])];
+  if(step==='core'){k.push('lsitVar');if(['full','tuck'].includes(S.a.lsitVar))k.push('lsitTime')}
+  if(step==='hand'){k.push('hsVar');if(['chest','back','free'].includes(S.a.hsVar))k.push('hsTime')}
+  return k}
+function validate(step){
+  const err={};
+  for(const k of keysFor(step)){const v=(S.a[k]??'').toString().trim();
+    if(k==='name'){if(v.length<2)err[k]='Enter your full name.';continue}
+    if(k==='email'){if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))err[k]='Enter a valid email address, such as name@example.com.';continue}
+    if(k==='lsitVar'||k==='hsVar'){if(!v)err[k]='Select one option.';continue}
+    const f=FIELDS[k];if(v===''){err[k]='Enter a number. Use 0 if you have not achieved this yet.';continue}
+    if(!/^\d+(\.\d+)?$/.test(v)){err[k]='Enter a number with no minus sign or letters.';continue}
+    const x=parseFloat(v);
+    if(f.kind==='reps'&&!Number.isInteger(x)){err[k]='Enter whole repetitions only.';continue}
+    if(x>f.max&&!S.v[k])err[k]=`${x} is unusually high. If it is a verified result, tick the box to confirm.`}
+  return err}
+/* ===== Views ===== */
+function field(k){const f=FIELDS[k],v=S.a[k]??'',er=S.err[k],over=v!==''&&parseFloat(v)>f.max;
+  return `<div class="f"><label for="${k}">${f.label}</label><p class="h" id="${k}-h">${f.help}</p><div class="in"><input id="${k}" data-k="${k}" inputmode="${f.kind==='reps'?'numeric':'decimal'}" autocomplete="off" value="${esc(v)}" aria-describedby="${k}-h ${k}-e" ${er?'aria-invalid="true"':''}><span>${f.kind==='reps'?'reps':'seconds'}</span></div>${over?`<label class="chk"><input type="checkbox" data-v="${k}" ${S.v[k]?'checked':''}> I verified this result</label>`:''}<p class="e" id="${k}-e" role="alert">${er||''}</p></div>`}
+function radios(name,opts){const er=S.err[name];return `<fieldset style="border:0;padding:0;margin:0 0 20px"><legend class="lab">${opts.q}</legend>${opts.o.map(([v,t,d])=>`<label class="opt"><input type="radio" name="${name}" value="${v}" ${S.a[name]===v?'checked':''}><span>${t}<small>${d}</small></span></label>`).join('')}<p class="e" role="alert">${er||''}</p></fieldset>`}
+function stageBody(step){
+  if(step==='push'||step==='pull'||step==='lower')return STAGE[step].keys.map(field).join('')+(step==='lower'?'<p class="h">Benchmark: 30 repetitions per leg. CALX scores the lower of your two legs so a weaker side is not hidden.</p>':'');
+  if(step==='core')return field('hollow')+radios('lsitVar',{q:'Which L-sit variation can you currently perform?',o:[['full','Full L-sit with legs extended','Seated on parallettes or the floor, legs straight and held off the ground.'],['tuck','Tuck L-sit with knees bent','Hips lifted, knees bent toward the chest. Recorded, not scored as a full L-sit.'],['none','I cannot currently hold an L-sit','No attempt needed. This is recorded, not scored as zero.']]})+(['full','tuck'].includes(S.a.lsitVar)?field('lsitTime'):'');
+  if(step==='hand')return radios('hsVar',{q:'Which handstand variation can you currently hold safely?',o:[['chest','Chest-to-wall handstand','Belly faces the wall, body in a straight line.'],['back','Back-to-wall handstand','Back faces the wall, heels touching it.'],['free','Freestanding handstand','No wall support. Recorded, not scored.'],['none','I cannot currently hold a handstand','No attempt needed. This is recorded, not scored as zero.']]})+(['chest','back','free'].includes(S.a.hsVar)?field('hsTime'):'');
+}
+function home(){return `<header class="hero"><div class="w"><h1 class="disp">CALX</h1><p class="sub">CALISTHENICS PERFORMANCE INDEX</p><h2>Measure Your Strength. Understand Your Performance.</h2>
+<p class="lead">Transform your calisthenics performance into a structured score. Discover your strongest areas, identify opportunities for improvement, and understand how your performance compares with defined exercise benchmarks.</p>
+<div class="row"><button class="btn" data-act="start">Start Your Assessment</button><a class="btn alt" href="#about">Explore CALX</a></div>
+<div class="ruler" aria-hidden="true"><i></i><b></b><span>1,000 = benchmark</span></div><p class="rl">The scale keeps going. 1,000 is a reference point, not a ceiling.</p></div></header>
+<section id="about"><div class="w"><h2>What is CALX?</h2><p style="max-width:62ch">CALX is a benchmark-based scoring system that summarizes your performance across ten selected calisthenics exercises. It helps you quantify those results, see your relative strengths and find areas you may want to develop.</p>
+<ul class="chips"><li>Pushing strength</li><li>Pulling strength</li><li>Lower-body performance</li><li>Core strength and endurance</li><li>Static holds</li><li>Balance and body control</li></ul>
+<p class="mute" style="max-width:62ch">CALX is a performance index. It is not a complete measure of health, muscle development, athletic ability or overall fitness, and it has not been scientifically validated.</p></div></section>
+<section><div class="w"><h2>What can CALX tell you?</h2><div class="cols">
+${[['Overall performance score','One number summarizing your scored exercises, with no maximum.'],['Individual exercise scores','See how each exercise compares with its defined benchmark.'],['Relative strengths','Find which measured categories are strongest compared with your others.'],['Improvement opportunities','Spot lower-scoring categories and possible training priorities.'],['Movement control','Track selected static holds and balance-related exercises.'],['Performance profile','View category scores, exercise results and movements that could not be scored.'],['Personalized report','Get an email with your results, the maths and your priorities.'],['Repeat assessments','Retake it any time and compare against reports you saved. CALX does not store your history.']].map(([t,d])=>`<div class="item"><h3>${t}</h3><p>${d}</p></div>`).join('')}</div>
+<div class="row" style="margin-top:34px"><button class="btn" data-act="start">Start Your Assessment</button></div></div></section>`+$('#info').innerHTML+foot()}
+function foot(){return `<footer><div class="w">CALX — Calisthenics Performance Index. Measure Your Strength. Understand Your Performance. Track Your Progress.<br>A performance index for selected exercises, not medical or fitness advice. Stop any exercise that causes pain.</div></footer>`}
+function shell(inner,pct){return `<div class="w"><div class="top"><span class="brand">CALX</span><button class="btn alt" data-act="home" style="min-height:44px">Exit</button></div>${pct!=null?`<div class="prog" role="progressbar" aria-valuenow="${Math.round(pct)}" aria-valuemin="0" aria-valuemax="100" aria-label="Assessment progress"><div style="width:${pct}%"></div></div><p class="rl">Step ${FLOW.indexOf(S.step)+1} of ${FLOW.length}</p>`:''}${inner}</div>`}
+function nav(back,next,label){return `<div class="nav"><button class="btn alt" data-go="${back}">Back</button><button class="btn" data-next="${next}">${label||'Continue'}</button></div>`}
+function view(){
+  const s=S.step,pct=FLOW.indexOf(s)/(FLOW.length-1)*100;
+  if(s==='home')return home();
+  if(s==='results')return results();
+  const i=FLOW.indexOf(s),prev=i>0?FLOW[i-1]:'home',next=FLOW[i+1];
+  if(s==='assess')return shell(`<div class="card"><h2 tabindex="-1">Before you begin</h2><p>The CALX assessment uses your reported performance across selected calisthenics exercises. Follow the movement instructions, enter controlled repetitions or hold durations, and select the variation that matches your current ability.</p><ul><li>Use controlled, technically sound repetitions.</li><li>Count only repetitions that meet the stated movement standards.</li><li>Enter hold durations in seconds.</li><li>Do not guess your maximum result.</li><li>Do not attempt movements you cannot perform safely.</li><li>Zero is a valid result when an exercise has not yet been achieved.</li><li>Some movement variations may be recorded without receiving a comparable numerical score.</li></ul></div>${nav(prev,next,'Continue')}`,pct);
+  if(s==='identity')return shell(`<div class="card"><h2 tabindex="-1">Where should we send your report?</h2><div class="f"><label for="name">Full name</label><input id="name" data-k="name" type="text" autocomplete="name" value="${esc(S.a.name||'')}" ${S.err.name?'aria-invalid="true"':''}><p class="e" role="alert">${S.err.name||''}</p></div><div class="f"><label for="email">Email address</label><p class="h">Your personalized CALX report will be sent to the email address you provide.</p><input id="email" data-k="email" type="email" autocomplete="email" value="${esc(S.a.email||'')}" ${S.err.email?'aria-invalid="true"':''}><p class="e" role="alert">${S.err.email||''}</p></div><p class="h">We collect your name and email only to produce and deliver this report. They are not used for marketing and you are not subscribed to anything. Your answers are not stored by CALX; the email delivery service may keep a send log. ${esc(CONFIG.retentionText)} To request deletion, contact ${esc(CONFIG.contactEmail||'the site owner')}.</p></div>${nav(prev,next)}`,pct);
+  if(STAGE[s])return shell(`<div class="card"><h2 tabindex="-1">${STAGE[s].t}</h2>${stageBody(s)}</div>${nav(prev,next)}`,pct);
+  if(s==='review'){
+    const r=compute(S.a);
+    return shell(`<div class="card"><h2 tabindex="-1">Review your answers</h2><p class="mute">Check everything below. Select Edit to change an answer.</p><p><b>${esc(S.a.name)}</b> · ${esc(S.a.email)} <button class="btn alt" data-go="identity" style="min-height:40px;padding:0 14px">Edit</button></p>
+    ${[['push','Pushing'],['pull','Pulling'],['lower','Lower body'],['core','Core'],['hand','Handstand']].map(([st,t])=>`<div class="ex"><div class="row" style="justify-content:space-between;align-items:center"><h3>${t}</h3><button class="btn alt" data-go="${st}" style="min-height:40px;padding:0 14px">Edit</button></div>${r.items.filter(i=>({push:['pushups','dips','pike'],pull:['pullups','deadhang'],lower:['squats','bss'],core:['hollow','lsit'],hand:['handstand']})[st].includes(i.k)).map(i=>`<p style="margin:0">${i.name}: ${esc(i.display)}${i.scored?'':' <span class="mute">(recorded, not scored)</span>'}</p>`).join('')}</div>`).join('')}</div>${nav('hand','results','Confirm and see results')}`,100)}
+}
+function interp(x,b,unit){const r=Math.abs(x-b)<0.5;return r?`Your ${unit} matches the defined benchmark level.`:x<b?`Your ${unit} is below the defined benchmark level.`:`Your ${unit} exceeds the defined benchmark level.`}
+function results(){
+  const r=S.r,sc=r.agg.score;
+  if(!r.eligible)return shell(`<div class="card"><h2 tabindex="-1">Not enough scored exercises</h2><p>An overall score needs at least ${CONFIG.aggregation.minEligible} scored exercises. You have ${r.agg.n}. Your recorded results are listed below.</p></div>${exCards(r)}`)+foot();
+  const max=Math.max(1500,sc*1.2),pos=v=>(v/max*100).toFixed(1)+'%',cmax=Math.max(150,...r.have.map(c=>c.idx))*1.1;
+  return shell(`<div class="card"><p class="mute" style="margin:0">CALX PERFORMANCE INDEX · ${esc(S.a.name)}</p><div class="score" aria-label="CALX score ${fmt(sc)}">${fmt(sc)}</div><p style="font-size:20px">${interp(sc,1000,'aggregate result')}</p>
+  <div class="scale" role="img" aria-label="Score ${fmt(sc)} on an open scale; benchmark at 1,000"><div class="t"></div><div class="m" style="left:${pos(1000)}"></div><span class="l" style="left:${pos(1000)}">1,000</span><div class="u" style="left:calc(${pos(sc)} - 3px)"></div></div>
+  <p class="rl">This scale adjusts to your score. 1,000 is the benchmark level, not a maximum. A score above 1,000 does not mean every exercise or category is above its benchmark.</p>
+  ${CONFIG.aggregation.confirmed?'':'<div class="note"><b>Provisional score.</b> The official aggregation rule (equal weighting, 10 × mean exercise score) has not yet been confirmed, so this total should not be treated as an official CALX score.</div>'}</div>
+  <div class="card"><h2>Performance summary</h2><div class="cols"><div><p class="mute" style="margin:0">Exercises scored</p><b>${r.agg.n} of ${r.items.length}</b></div><div><p class="mute" style="margin:0">Recorded, not scored</p><b>${r.items.length-r.agg.n}</b></div><div><p class="mute" style="margin:0">Highest category</p><b>${r.high.name} (${fmt(r.high.idx)})</b></div><div><p class="mute" style="margin:0">Lowest category</p><b>${r.low.name} (${fmt(r.low.idx)})</b></div></div>
+  <p style="margin-top:16px" class="mute">Compared with your other measured categories, ${r.high.name.toLowerCase()} is your strongest measured area${r.have.length>1?` and ${r.low.name.toLowerCase()} scores lowest`:''}. These are comparisons within your own results, not against other people.</p></div>
+  <div class="card"><h2>Category profile</h2><p class="mute">Category index = mean of scored exercises in the category. Gold line = benchmark (100).</p>${r.cats.map(c=>c.idx===null?`<div class="bar"><span>${c.name}</span><span class="mute">Insufficient data</span></div>`:`<div class="bar"><span>${c.name}</span><div class="tr"><div class="fl" style="width:${(c.idx/cmax*100).toFixed(1)}%"></div><div class="bm" style="left:${(100/cmax*100).toFixed(1)}%"></div></div><b>${fmt(c.idx)}</b></div>`).join('')}</div>
+  <div class="card"><h2>Improvement priorities</h2>${r.priorities.length?r.priorities.map(p=>`<div class="item" style="margin-bottom:16px"><h3>${p.t}</h3><p>${p.w}</p></div>`).join(''):'<p>Not enough category data to suggest priorities. Add more scored exercises in a future assessment.</p>'}<p class="h">Suggestions are based only on your reported results and are not training prescriptions or guarantees.</p></div>
+  ${exCards(r)}
+  <div class="card"><h2>Your report</h2><p id="mailst" class="status">${mailMsg()}</p><div class="row"><button class="btn" data-act="send" ${CONFIG.emailjs.publicKey?'':'disabled'}>Email my report</button><button class="btn alt" data-act="dl">Download report</button><button class="btn alt" data-act="print">Print</button></div></div>
+  <div class="row" style="margin-bottom:40px"><button class="btn alt" data-go="review">Edit answers</button><button class="btn alt" data-act="restart">Start over</button></div>`)+$('#info').innerHTML+foot()}
+function exCards(r){return `<div class="card"><h2>Exercise results</h2>${r.items.map(i=>{const e=E[i.k];return `<div class="ex"><h3>${i.name}</h3>${i.scored?`<div class="big">${fmt(i.score,1)}</div><p style="margin:0">Result: ${esc(i.display)} · Benchmark: ${e.bench} ${e.kind==='reps'?'reps':'s'}${i.k==='bss'?' per leg':''} · Exponent: ${e.exp}</p><p class="h" style="margin:4px 0"><span class="fx">100 × (${i.result} ÷ ${e.bench}) ^ ${e.exp} = ${fmt(i.score,1)}</span></p><p style="margin:0">${interp(i.score,100,'result')}</p>`:`<p style="margin:0">Recorded: ${esc(i.display)}</p><p class="mute" style="margin:0">${i.note}</p>`}</div>`}).join('')}</div>`}
+function mailMsg(){return CONFIG.emailjs.publicKey?'Sending your report…':'Email delivery is not configured on this site, so your report was not emailed. Download or print it instead.'}
+/* ===== Report / email ===== */
+function reportHTML(){
+  const r=S.r,s=r.agg.score,st='font-family:Arial,sans-serif';
+  return `<div style="${st};background:#0a0d1c;color:#f4f5fb;padding:28px;max-width:640px;margin:auto"><h1 style="margin:0;letter-spacing:4px">CALX</h1><p style="color:#c9a24b;margin:0 0 18px">Calisthenics Performance Index</p><p>Hi ${esc(S.a.name)}, here is your report.</p>
+  <p style="margin:0;color:#a7acc8">CALX PERFORMANCE INDEX</p><p style="font-size:56px;font-weight:bold;margin:0">${r.eligible?fmt(s):'Not enough scored exercises'}</p><p>${r.eligible?interp(s,1000,'aggregate result'):''} 1,000 is a benchmark level, not a maximum. There is no ceiling.</p>
+  ${CONFIG.aggregation.confirmed?'':'<p style="color:#e9d9ad"><b>Provisional:</b> the aggregation rule is not yet officially confirmed.</p>'}
+  <p><b>Overall formula:</b> 10 × mean of ${r.agg.n} scored exercise scores. Exercise score = 100 × (result ÷ benchmark) ^ exponent.</p>
+  <h3 style="color:#c9a24b">Categories</h3>${r.cats.map(c=>`<p style="margin:2px 0">${c.name}: ${c.idx===null?'Insufficient data':fmt(c.idx)}</p>`).join('')}
+  <h3 style="color:#c9a24b">Exercises</h3>${r.items.map(i=>`<p style="margin:6px 0">${i.name}: ${esc(i.display)} — ${i.scored?`score ${fmt(i.score,1)} (benchmark ${E[i.k].bench}, exponent ${E[i.k].exp})`:'recorded, not scored. '+i.note}</p>`).join('')}
+  <h3 style="color:#c9a24b">Improvement priorities</h3>${r.priorities.map(p=>`<p><b>${p.t}.</b> ${p.w}</p>`).join('')||'<p>Not enough category data.</p>'}
+  <p style="color:#a7acc8;font-size:12px">CALX is a performance index, not a measure of health or overall fitness. It has no scientific validation or population rankings.</p></div>`}
+async function sendMail(){
+  const c=CONFIG.emailjs,el=$('#mailst');if(!c.publicKey||!c.serviceId||!c.templateId){if(el)el.textContent=mailMsg();return}
+  if(el)el.textContent='Sending your report…';
+  try{const res=await fetch('https://api.emailjs.com/api/v1.0/email/send',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({service_id:c.serviceId,template_id:c.templateId,user_id:c.publicKey,template_params:{to_name:S.a.name,to_email:S.a.email,subject:'Your CALX Performance Index report',report_html:reportHTML()}})});
+    if(!res.ok)throw new Error(await res.text());$('#mailst').textContent='Your report was sent to '+S.a.email+'. Check spam if it does not arrive.'}
+  catch(e){const x=$('#mailst');if(x)x.textContent='The email could not be sent. You can try again or download your report.'}}
+/* ===== Events ===== */
+function render(keepScroll){const y=scrollY;$('#app').innerHTML=view();if(keepScroll)scrollTo(0,y);else{scrollTo(0,0);const h=$('#app h2[tabindex]');if(h)h.focus({preventScroll:true})}}
+function go(step){S.step=step;S.err={};render()}
+function next(step){
+  const cur=S.step;
+  if(step==='results'){for(const st of FLOW.slice(1,-1)){const e=validate(st);if(Object.keys(e).length){S.step=st;S.err=e;render();focusErr();return}}
+    S.r=compute(S.a);S.step='results';render();sendMail();return}
+  const e=validate(cur);if(Object.keys(e).length){S.err=e;render(true);focusErr();return}go(step)}
+function focusErr(){const k=Object.keys(S.err)[0],el=document.getElementById(k)||document.querySelector(`[name="${k}"]`);if(el)el.focus()}
+const app=$('#app');
+app.addEventListener('click',e=>{const b=e.target.closest('button,a');if(!b)return;
+  if(b.dataset.go)go(b.dataset.go);else if(b.dataset.next)next(b.dataset.next);
+  else if(b.dataset.act==='start')go('assess');else if(b.dataset.act==='home'||b.dataset.act==='restart'){if(b.dataset.act==='restart'){S.a={};S.v={}}go('home')}
+  else if(b.dataset.act==='send')sendMail();
+  else if(b.dataset.act==='print')print();
+  else if(b.dataset.act==='dl'){const u=URL.createObjectURL(new Blob([reportHTML()],{type:'text/html'})),a=document.createElement('a');a.href=u;a.download='CALX-report.html';a.click();URL.revokeObjectURL(u)}});
+app.addEventListener('input',e=>{const k=e.target.dataset.k;if(k)S.a[k]=e.target.value});
+app.addEventListener('change',e=>{const t=e.target;if(t.dataset.v){S.v[t.dataset.v]=t.checked;return}
+  if(t.type==='radio'){S.a[t.name]=t.value;delete S.err[t.name];render(true);document.querySelector(`[name="${t.name}"]:checked`)?.focus()}});
+/* parameters table + footer info are filled after each render */
+new MutationObserver(()=>{const t=$('#ptable');if(t&&!t.children.length)t.innerHTML=Object.values(E).map(e=>`<tr><td>${e.name}</td><td>${e.bench} ${e.kind==='reps'?'reps':'s'}${e.name.includes('split')?' per leg':''}</td><td>${e.exp}</td><td>${CONFIG.categories[e.cat]}</td></tr>`).join('');
+  const r=$('#ret');if(r&&!r.textContent)r.textContent=CONFIG.retentionText||'The send-log retention period is set by the site owner.';
+  const c=$('#ctc');if(c&&!c.textContent)c.textContent=CONFIG.contactEmail||'the site owner';}).observe(app,{childList:true,subtree:true});
+render();
+/* ===== Self-test: run CALX.selfTest() in the browser console ===== */
+window.CALX={exScore,aggregate,compute,selfTest(){
+  const t=[],ok=(n,c)=>t.push([n,!!c]);
+  const bench=Object.keys(E).map(k=>exScore(k,E[k].bench));
+  ok('every benchmark scores 100',bench.every(x=>Math.abs(x-100)<1e-9));
+  ok('all benchmarks aggregate to 1000',Math.abs(aggregate(bench).score-1000)<1e-9);
+  ok('push-ups 40 = 100',Math.abs(exScore('pushups',40)-100)<1e-9);
+  ok('above benchmark exceeds 100 (uncapped)',exScore('pullups',20)>100*Math.pow(2,1.4));
+  ok('zero scores zero',exScore('pullups',0)===0);
+  ok('mean 120 -> 1200',Math.abs(aggregate([120,120]).score-1200)<1e-9);
+  ok('empty aggregate is null',aggregate([]).score===null);
+  const a={pushups:40,dips:20,pike:20,pullups:10,deadhang:60,squats:60,bssL:30,bssR:30,hollow:60,lsitVar:'tuck',lsitTime:20,hsVar:'free',hsTime:15};
+  const r=compute(a);ok('tuck/freestanding not scored',r.agg.n===8&&Math.abs(r.agg.score-1000)<1e-9);
+  console.table(t);return t.every(x=>x[1])}};
+</script>
+</body>
+</html>
